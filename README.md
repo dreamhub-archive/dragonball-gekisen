@@ -20,7 +20,7 @@ It leans on the Dantom libraries and an HTML output library for its interface.
 | **Contents** | 35 source files · 2 maps · 590 icon sheets · 23 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/dragonball-gekisen
+https://atomixentertainment.org/dragonball-gekisen
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
